@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Full-Size Popup Opener</title>
+</head>
+<body>
+    <button onclick="openFullPopup()">Open Random Digits in Full-Size Panel</button>
+    <script>
+        function openFullPopup() {
+            const width = window.screen.width;
+            const height = window.screen.height;
+            window.open('https://youradmirer09.github.io/C1/C.html', 'RandomDigitsFull', `width=${width},height=${height},scrollbars=no,resizable=yes,top=0,left=0`);
+        }
+    </script>
+</body>
+</html>
